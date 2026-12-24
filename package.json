@@ -16,7 +16,7 @@
     "@gmod/tabix": "^1.5.3",
     "@gmod/vcf": "^5.0.6",
     "assert": "^2.0.0",
-    "axios": "^1.4.0",
+    "axios": "^1.22.0",
     "bootstrap": "^4.6.1",
     "browserify-zlib": "^0.2.0",
     "buffer": "^6.0.3",
